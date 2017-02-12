@@ -1,2 +1,3 @@
 **Plugin Stuffs**
 - [Changelog](https://github.com/WolereQ/WMoreWorldOptions/wiki/Changelog)
+- [Works](https://github.com/WolereQ/WMoreWorldOptions/wiki/Work)
