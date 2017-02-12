@@ -2,12 +2,12 @@ Welcome to work page!
 Here I'll post what I am currently making and planing to make in plugin!
 
 Plugin Making Progress:
-All things - 1%
-Mobs - 0%
-Music - 1%
-Blocks - 1%
-Items - 1%
-Structures - 0%
+- All things - 1%
+- Mobs - 0%
+- Music - 1%
+- Blocks - 1%
+- Items - 1%
+- Structures - 0%
 
 
 
@@ -16,4 +16,4 @@ Plugin What I am making now:
 
 
 Plugin ToDo List:
-- Dinish plugin maybe xD
+- Finish plugin maybe xD
