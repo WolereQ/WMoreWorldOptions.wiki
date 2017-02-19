@@ -2,7 +2,7 @@ God Crafting is something like new structure where you can craft special items l
 
 You can make it only in north direction.
 
-![s](http://imgur.com/5hs2prT)
+![](http://imgur.com/5hs2prT)
 
 
 
@@ -11,13 +11,13 @@ You can make it only in north direction.
 ### Tier 0
 
 Layer 0
-[Imgur](http://i.imgur.com/8RjkiRG.png)
+
 
 Layer 1
-![s](http://imgur.com/GHPPAvI)
+![](http://imgur.com/GHPPAvI)
 
 Layer 2
-![s](http://imgur.com/8RjkiRG)
+![](http://imgur.com/8RjkiRG)
 
 
 ### Tier 1
