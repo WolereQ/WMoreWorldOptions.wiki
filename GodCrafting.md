@@ -11,7 +11,7 @@ You can make it only in north direction.
 ### Tier 0
 
 Layer 0
-
+![](https://github.com/WolereQ/WMoreWorldOptions/blob/master/2017-02-19_12.34.53.png)
 
 Layer 1
 ![](http://imgur.com/GHPPAvI)
