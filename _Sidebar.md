@@ -10,6 +10,7 @@
 
 
 **New Structures**
+- [GodCrafting](https://github.com/WolereQ/WMoreWorldOptions/wiki/GodCrafting)
 
 
 **New Mobs**
