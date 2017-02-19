@@ -7,7 +7,7 @@
 
 
 **New Items**
-
+- [God Statue](https://github.com/WolereQ/WMoreWorldOptions/wiki/God-Statue)
 
 **New Structures**
 - [GodCrafting](https://github.com/WolereQ/WMoreWorldOptions/wiki/GodCrafting)
