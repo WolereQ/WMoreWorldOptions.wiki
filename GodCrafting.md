@@ -11,7 +11,7 @@ You can make it only in north direction.
 ### Tier 0
 
 Layer 0
-![s](http://imgur.com/tK8eObO)
+[Imgur](http://i.imgur.com/8RjkiRG.png)
 
 Layer 1
 ![s](http://imgur.com/GHPPAvI)
