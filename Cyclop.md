@@ -8,7 +8,7 @@ Equipment:
 - Leather Leggings
 - Leather Boots
 
-Hp: 30
+HP: 30
 
 ![Cyclop](https://github.com/WolereQ/WMoreWorldOptions/blob/master/2017-02-26_16.25.36.png)
 
@@ -27,3 +27,8 @@ Cyclop has 3 attacks:
 - Can make effect cloud (gives confusion (160sec) and poison (35sec)
 
 ## Drops
+
+- [Dark Gem](s) [1-3] [2%]
+- Golden Nuggets [1-7] [25%]
+- [Ariz Gem](s) [1-4] [10%]
+- [Dark Fire](s) [1-2] [3%]
