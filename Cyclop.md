@@ -2,7 +2,7 @@
 
 Cyclop is a new mob in normal world
 
-HP - 30
+HP: 30
 Equipment:
 - Leather Chestplate
 - Leather Leggings
