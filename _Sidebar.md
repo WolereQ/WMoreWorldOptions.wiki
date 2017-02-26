@@ -14,7 +14,7 @@
 
 
 **New Mobs**
-
+- [Cyclop]
 
 **Configuration**
 
