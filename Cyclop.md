@@ -2,4 +2,26 @@
 
 Cyclop is a new mob in normal world
 
+HP - 30
+Equipment:
+- Leather Chestplate
+- Leather Leggings
+- Leather Boots
+
 ![Cyclop](https://github.com/WolereQ/WMoreWorldOptions/blob/master/2017-02-26_16.25.36.png)
+
+
+## Spawning
+
+Cyclop has 5% chance to spawn in normal world
+
+
+## Attacks
+
+Cyclop has 3 attacks:
+
+- Can summon minions
+- Can make explosion
+- Can make effect cloud (gives confusion (160sec) and poison (35sec)
+
+## Drops
