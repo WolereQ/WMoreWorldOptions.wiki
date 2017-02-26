@@ -14,7 +14,7 @@
 
 
 **New Mobs**
-- [Cyclop]
+- [Cyclop](https://github.com/WolereQ/WMoreWorldOptions/wiki/Cyclop)
 
 **Configuration**
 
