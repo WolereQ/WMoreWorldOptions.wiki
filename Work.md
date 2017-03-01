@@ -3,10 +3,10 @@ Here I'll post what I am currently making and planing to make in plugin!
 
 Plugin Making Progress:
 - All things - 1%
-- Mobs - 0%
+- Mobs - 2%
 - Music - 1%
-- Blocks - 1%
-- Items - 1%
+- Blocks - 0%
+- Items - 4%
 - Structures - 0%
 
 
