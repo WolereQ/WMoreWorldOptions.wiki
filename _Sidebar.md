@@ -3,20 +3,10 @@
 - [Works](https://github.com/WolereQ/WMoreWorldOptions/wiki/Work)
 
 
-**New Blocks**
-
-
 **New Items**
 - [God Statue](https://github.com/WolereQ/WMoreWorldOptions/wiki/God-Statue)
 
-**New Structures**
-- 
 
 
 **New Mobs**
 - [Cyclop](https://github.com/WolereQ/WMoreWorldOptions/wiki/Cyclop)
-
-**Configuration**
-
-
-**Commands**
