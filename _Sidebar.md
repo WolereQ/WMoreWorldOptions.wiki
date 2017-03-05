@@ -9,3 +9,4 @@
 
 **New Mobs**
 - [Cyclop](https://github.com/WolereQ/WMoreWorldOptions/wiki/Cyclop)
+- [Forgetten Soul](https://github.com/WolereQ/WMoreWorldOptions/wiki/Forgetten-Soul)
