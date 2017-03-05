@@ -1,3 +1,5 @@
 #Blank Rune
 
-With it you can make special runes for special craftings like crystals
+With it you can make new types of runes:
+
+* [Life Rune](s) 
