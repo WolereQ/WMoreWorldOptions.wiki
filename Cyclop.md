@@ -30,5 +30,5 @@ Cyclop has 3 attacks:
 
 - [Dark Gem](s) [1-3] [2%]
 - Golden Nuggets [1-7] [25%]
-- [Ariz Gem](s) [1-4] [10%]
+- [Ariz Crystal](s) [1-4] [10%]
 - [Dark Fire](s) [1-2] [3%]
