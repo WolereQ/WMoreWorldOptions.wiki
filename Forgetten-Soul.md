@@ -40,3 +40,6 @@ Forgetten Soul has:
     - [Ariz Crystal](s) [1-3] [5%]
 
 
+##Bugs
+
+Sometimes it spawns with golden sword
