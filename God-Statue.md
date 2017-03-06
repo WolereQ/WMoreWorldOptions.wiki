@@ -5,8 +5,7 @@
 
 ##How to get it?
 
-Now, you can't get it, so it makes impossible to get holy items
-
+Now, you can't get it.
 
 
 ##What you can do with it?
