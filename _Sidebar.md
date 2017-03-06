@@ -6,6 +6,7 @@
 **New Items**
 - [God Statue](https://github.com/WolereQ/WMoreWorldOptions/wiki/God-Statue)
 - [Blank Rune](https://github.com/WolereQ/WMoreWorldOptions/wiki/Blank-Rune)
+- [Life Rune](https://github.com/WolereQ/WMoreWorldOptions/wiki/Life-Rune)
 
 **New Mobs**
 - [Cyclop](https://github.com/WolereQ/WMoreWorldOptions/wiki/Cyclop)
