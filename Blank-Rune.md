@@ -10,5 +10,5 @@
 
 With it you can make new types of runes:
 
-* [Life Rune](s) 
-* [Fire Rune](s) 
+* [Life Rune](Life Rune) 
+* [Fire Rune](Fire Rune) 
