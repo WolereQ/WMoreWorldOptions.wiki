@@ -12,3 +12,5 @@
 **New Mobs**
 - [Cyclop](https://github.com/WolereQ/WMoreWorldOptions/wiki/Cyclop)
 - [Forgetten Soul](https://github.com/WolereQ/WMoreWorldOptions/wiki/Forgetten-Soul)
+- [Demon](https://github.com/WolereQ/WMoreWorldOptions/wiki/Demon)
+- [Devil](https://github.com/WolereQ/WMoreWorldOptions/wiki/Devil)
