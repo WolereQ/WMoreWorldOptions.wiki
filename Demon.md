@@ -19,7 +19,7 @@ Demon has 1% chance to spawn i Nether.
 
 ##Attacks
 
- -  spawns random amount of [Devils](s) (1-3)
+ -  spawns random amount of [Devils](https://github.com/WolereQ/WMoreWorldOptions/wiki/Devil) (1-3)
  -  spawns one [Forgetten Soul](https://github.com/WolereQ/WMoreWorldOptions/wiki/Forgetten-Soul)
  -  creates lava on you
  -  throws in the air
