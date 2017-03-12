@@ -11,6 +11,7 @@
 - [Life Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Life-Crystal)
 - [Fire Rune](https://github.com/WolereQ/WMoreWorldOptions/wiki/Fire-Rune)
 - [Fire Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Fire-Crystal)
+- [Ariz Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Ariz-Crystal)
 
 **New Mobs**
 - [Cyclop](https://github.com/WolereQ/WMoreWorldOptions/wiki/Cyclop)
