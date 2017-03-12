@@ -10,5 +10,5 @@
 
 With Blank Crystal you can make new types of crystals:
 
-*[Life Crystal](Life Crystal)
-*[Fire Crystal](Fire Crystal)
+* [Life Crystal](Life Crystal)
+* [Fire Crystal](Fire Crystal)
