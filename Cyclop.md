@@ -28,7 +28,7 @@ Cyclop has 3 attacks:
 
 ## Drops
 
-- [Dark Gem](s) [1-3] [2%]
+- [Dark Gem](Dark Gem) [1-3] [2%]
 - Golden Nuggets [1-7] [25%]
 - [Ariz Crystal](Ariz Crystal) [1-4] [10%]
 - [Dark Fire](s) [1-2] [3%]
