@@ -13,6 +13,7 @@
 - [Fire Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Fire-Crystal)
 - [Ariz Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Ariz-Crystal)
 - [Quriz Gem](https://github.com/WolereQ/WMoreWorldOptions/wiki/Quriz-Gem)
+- [Dark Gem](https://github.com/WolereQ/WMoreWorldOptions/wiki/Dark-Gem)
 
 **New Mobs**
 - [Cyclop](https://github.com/WolereQ/WMoreWorldOptions/wiki/Cyclop)
