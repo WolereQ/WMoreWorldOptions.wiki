@@ -10,4 +10,4 @@
 
 With Life Rune you can make life items:
 
--[Life Crystal](Life Crystal)
+* [Life Crystal](Life Crystal)
