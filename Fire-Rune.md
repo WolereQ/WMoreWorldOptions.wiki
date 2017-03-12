@@ -9,4 +9,6 @@
 
 ##What you can do with it?
 
-With Fire Rune you can make fire items
+With Fire Rune you can make fire items:
+
+* [Fire Crystal](Fire Crystal)
