@@ -37,7 +37,7 @@ Forgetten Soul has:
   - normal world:
 
     - [Quriz Gem](s) [1-5] [10%]
-    - [Ariz Crystal](s) [1-3] [5%]
+    - [Ariz Crystal](Ariz Crystal) [1-3] [5%]
 
 
 ##Bugs
