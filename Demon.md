@@ -27,5 +27,5 @@ Demon has 1% chance to spawn i Nether.
 ##Drops
 
  - [Vulcanic Gold Ingot](s) [1-3] [3%]
- - [Dark Fire](s) [1-4] [10%]
+ - [Dark Fire](Dark Fire) [1-4] [10%]
  - Diamonds [1-10] [20%]
