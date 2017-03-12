@@ -8,4 +8,6 @@
 
 ##What you can do with it?
 
-With Life Rune you can make life items
+With Life Rune you can make life items:
+
+-[Life Crystal](Life Crystal)
