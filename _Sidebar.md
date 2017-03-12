@@ -15,6 +15,7 @@
 - [Quriz Gem](https://github.com/WolereQ/WMoreWorldOptions/wiki/Quriz-Gem)
 - [Dark Gem](https://github.com/WolereQ/WMoreWorldOptions/wiki/Dark-Gem)
 - [Dark Emerald](https://github.com/WolereQ/WMoreWorldOptions/wiki/Dark-Emerald)
+- [Dark Fire](https://github.com/WolereQ/WMoreWorldOptions/wiki/Dark-Fire)
 
 **New Mobs**
 - [Cyclop](https://github.com/WolereQ/WMoreWorldOptions/wiki/Cyclop)
