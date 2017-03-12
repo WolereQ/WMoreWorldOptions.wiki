@@ -31,8 +31,8 @@ Forgetten Soul has:
   - Nether:
 
     - [Dark Fire](s) [1-3] [15%]
-    - [Dark Gem](s) [1-5] [5%]
-    - [Dark Emerald](s) [1-3] [10%]
+    - [Dark Gem](Dark Gem) [1-5] [5%]
+    - [Dark Emerald](Dark Emerald) [1-3] [10%]
 
   - normal world:
 
