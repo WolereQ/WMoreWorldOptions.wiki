@@ -8,6 +8,7 @@
 - [Blank Rune](https://github.com/WolereQ/WMoreWorldOptions/wiki/Blank-Rune)
 - [Blank Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Blank-Crystal)
 - [Life Rune](https://github.com/WolereQ/WMoreWorldOptions/wiki/Life-Rune)
+- [Life Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Life-Crystal)
 - [Fire Rune](https://github.com/WolereQ/WMoreWorldOptions/wiki/Fire-Rune)
 - [Fire Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Fire-Crystal)
 
