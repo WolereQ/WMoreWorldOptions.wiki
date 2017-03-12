@@ -9,6 +9,7 @@
 - [Blank Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Blank-Crystal)
 - [Life Rune](https://github.com/WolereQ/WMoreWorldOptions/wiki/Life-Rune)
 - [Fire Rune](https://github.com/WolereQ/WMoreWorldOptions/wiki/Fire-Rune)
+- [Fire Crystal](https://github.com/WolereQ/WMoreWorldOptions/wiki/Fire-Crystal)
 
 **New Mobs**
 - [Cyclop](https://github.com/WolereQ/WMoreWorldOptions/wiki/Cyclop)
