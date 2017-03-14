@@ -2,6 +2,12 @@
 
 ## 2017/3/14
 
+**Slimes on desert?**
+
+What will they drop?
+
+![](https://github.com/WolereQ/WMoreWorldOptions/blob/master/slimes.png)
+
 **Structures Test**
 
 I don't know what happened here xD
