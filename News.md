@@ -6,6 +6,8 @@
 
 What will they drop?
 
+Normal slimeballs, or maybe special from desert...
+
 ![](https://github.com/WolereQ/WMoreWorldOptions/blob/master/slimes.png)
 
 **Structures Test**
